@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dark-900: #0a0b0f;
+  --color-dark-800: #12131a;
+  --color-dark-700: #1a1b24;
+  --color-dark-600: #22232e;
+  --color-dark-500: #2a2b38;
+  --color-dark-400: #3a3b4a;
+  --color-cyan-400: #22d3ee;
+  --color-cyan-500: #06b6d4;
+  --color-cyan-600: #0891b2;
+  --color-green-400: #4ade80;
+  --color-green-500: #22c55e;
+  --color-amber-400: #fbbf24;
+  --color-red-400: #f87171;
+  --font-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, Consolas, monospace;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-dark-500) transparent;
+  }
+
+  ::selection {
+    background: rgba(34, 211, 238, 0.2);
+    color: white;
+  }
+}
