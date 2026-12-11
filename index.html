@@ -2,17 +2,74 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/jpeg" href="/favicon.jpg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Professional bug bounty hunting checklist for Web, API, Android, iOS and Web3 security testing" />
+    <meta name="description" content="Interactive bug bounty checklist with 6,118 security test cases for Web, API, Android, iOS and Web3. Your progress is saved in your browser." />
+    <meta name="author" content="Anantha Narayanan R (evertrustai)" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#12131a" />
+    <link rel="canonical" href="https://checklist.evertrustai.in/" />
+
+    <!-- Icons -->
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!-- Open Graph (LinkedIn, WhatsApp, Facebook, Slack, Discord) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="EverTrustAI" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:url" content="https://checklist.evertrustai.in/" />
+    <meta property="og:title" content="Bug Bounty Checklist — 6,118 Security Test Cases" />
+    <meta property="og:description" content="Interactive checklist for Web, API, Android, iOS and Web3 bug bounty testing. Search, tick off checks and track progress in your browser." />
+    <meta property="og:image" content="https://checklist.evertrustai.in/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Bug Bounty Checklist: 6,118 security test cases for Web, API, Android, iOS and Web3" />
+
+    <!-- X / Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Bug Bounty Checklist — 6,118 Security Test Cases" />
+    <meta name="twitter:description" content="Interactive checklist for Web, API, Android, iOS and Web3 bug bounty testing. Search, tick off checks and track progress in your browser." />
+    <meta name="twitter:image" content="https://checklist.evertrustai.in/og-image.png" />
+    <meta name="twitter:image:alt" content="Bug Bounty Checklist: 6,118 security test cases for Web, API, Android, iOS and Web3" />
+
+    <!-- Structured data: a free web app made by the person behind evertrustai.in -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Bug Bounty Checklist",
+      "url": "https://checklist.evertrustai.in/",
+      "image": "https://checklist.evertrustai.in/og-image.png",
+      "description": "Interactive bug bounty checklist with 6,118 security test cases across Web (1,992), API (1,325), Android (1,090), iOS (888) and Web3 (823). Progress is stored locally in the browser.",
+      "applicationCategory": "SecurityApplication",
+      "operatingSystem": "Any (web browser)",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+      "keywords": "bug bounty checklist, penetration testing checklist, web security testing, API security testing, Android security testing, iOS security testing, Web3 security, VAPT",
+      "author": {
+        "@type": "Person",
+        "@id": "https://evertrustai.in/#person",
+        "name": "Anantha Narayanan R",
+        "alternateName": "evertrustai",
+        "url": "https://evertrustai.in/"
+      },
+      "sameAs": ["https://github.com/evertrustai/bug-bounty-checklist"]
+    }
+    </script>
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-    <title>Bug Bounty Checklist | EverTrustAI</title>
+    <title>Bug Bounty Checklist — Web, API, Mobile &amp; Web3 | EverTrustAI</title>
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <h1>Bug Bounty Checklist</h1>
+      <p>An interactive checklist of 6,118 security test cases for bug bounty hunting and penetration testing: Web (1,992), API (1,325), Android (1,090), iOS (888) and Web3 (823). Turn on JavaScript to search the checks and track your progress. Made by <a href="https://evertrustai.in/">Anantha Narayanan R (evertrustai)</a>.</p>
+    </noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
